@@ -1,0 +1,11 @@
+:root {
+  --main-color: #49586e;
+  --text-color: #8634fa;
+  --accent-color: #b078ff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
